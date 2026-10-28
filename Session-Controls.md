@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/wisdommen/progress-board/main/docs/images/panel-sessions.png" alt="The Sessions tab" width="760">
+
 Each session card in the Sessions tab has an action menu with four controls. All of them cost tokens, because they run a turn in the target session.
 
 | Control | What it does |

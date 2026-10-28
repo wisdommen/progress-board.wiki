@@ -1,5 +1,7 @@
 ## Priority levels
 
+<img src="https://raw.githubusercontent.com/wisdommen/progress-board/main/docs/images/panel-priorities.png" alt="The Priorities tab" width="760">
+
 Every item has one of five levels: **pinned, high, normal, low, deferred**. An item inherits its phase's level unless it has its own. In the Priorities tab, use the arrows or the level picker to change it. Expanded rows in Progress are sorted by effective level, keeping plan order within a level. Markers: `⇡` pinned, `↑` high, `↓` low, `‖` deferred. The band does not change.
 
 ## Only you set priorities

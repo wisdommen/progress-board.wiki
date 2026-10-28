@@ -12,6 +12,8 @@ Row actions sit at the start of each row. Selecting a row in Sessions or Priorit
 
 ## Progress
 
+<img src="https://raw.githubusercontent.com/wisdommen/progress-board/main/docs/images/panel-progress.png" alt="The Progress tab" width="760">
+
 - **Overview row.** Every active plan appears as a button; press one to focus it. Plans come from the repository index, attributed sessions, claims, and the focused or most recent plan.
 - **Completion history.** Items completed per day over the last 14 local calendar days, including back-filled dates. There is no estimated finish date. Daily counts are also shown as text.
 - **Search and filters.** Type in the pane's input box to filter item titles (on surfaces without one, `/progress find` is filled into the prompt). Status filters: all, in progress, wrapping, not started, completed. Matching phases open; others collapse.
@@ -25,16 +27,24 @@ Shortcuts: `a` accept draft, `e` edit draft, `x` reject draft, `v` inspect chang
 
 ## Priorities
 
+<img src="https://raw.githubusercontent.com/wisdommen/progress-board/main/docs/images/panel-priorities.png" alt="The Priorities tab" width="760">
+
 Open items grouped by level: pinned, high, normal, low, deferred. Empty groups are hidden, and finished items and sessions that have ended are left out. Use the arrows or the level picker on a row to change its level. The **▶** button at the start of a row dispatches that item now; it costs tokens and asks for confirmation. See [[Priorities and Dispatch]].
 
 ## Sessions
+
+<img src="https://raw.githubusercontent.com/wisdommen/progress-board/main/docs/images/panel-sessions.png" alt="The Sessions tab" width="760">
 
 Each card shows the model, this session's own cost, context use (with a warning at the threshold set in [[Settings]]), state, current step or tool, and the last reply clipped to 80 cells. Missing usage data is shown as unavailable. The action menu offers compact, check progress, interrupt and send a message; see [[Session Controls]].
 
 ## Activity
 
+<img src="https://raw.githubusercontent.com/wisdommen/progress-board/main/docs/images/panel-activity.png" alt="The Activity tab" width="760">
+
 Completions, events and decisions from the last seven days. Filters: all, completions, events, decisions.
 
 ## Settings
+
+<img src="https://raw.githubusercontent.com/wisdommen/progress-board/main/docs/images/panel-settings.png" alt="The Settings tab" width="760">
 
 See [[Settings]].

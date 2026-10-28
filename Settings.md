@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/wisdommen/progress-board/main/docs/images/panel-settings.png" alt="The Settings tab" width="760">
+
 The Settings tab lists every option with all its choices. The current value is highlighted; select any choice to set it. Selecting an option shows a short explanation of what it does.
 
 ## What costs tokens

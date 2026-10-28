@@ -1,9 +1,6 @@
 The band is two lines drawn above the prompt: the current session first, then the overall plan. It uses the selected [[Languages|language]].
 
-```text
-● This session  Add login rate limit  ■■■■■■······  2/5   Working on Write tests
-  Overall       ■■■■■■■■■■■■········  12/30  3 sessions · Waiting for you 2
-```
+<img src="https://raw.githubusercontent.com/wisdommen/progress-board/main/docs/images/band.png" alt="The two-line band above the prompt" width="760">
 
 ## Session line
 

@@ -2,6 +2,8 @@
 
 For installation, see the [README](https://github.com/wisdommen/progress-board#install). A Chinese introduction is available: [[Chinese introduction|中文介绍]].
 
+<img src="https://raw.githubusercontent.com/wisdommen/progress-board/main/docs/images/panel-progress.png" alt="The Progress tab of the /progress panel" width="760">
+
 ## Using it
 
 - [[The Band]]: the two lines above the prompt.
